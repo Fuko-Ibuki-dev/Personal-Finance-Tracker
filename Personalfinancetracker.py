@@ -969,6 +969,6 @@ for ws in wb.worksheets:
         if ws.row_dimensions[r].height is None or ws.row_dimensions[r].height < 16:
             ws.row_dimensions[r].height = 18
 
-OUT = "/home/claude/PersonalFinanceTracker.xlsx"
+OUT = "/path/PersonalFinanceTracker.xlsx"
 wb.save(OUT)
 print("Saved:", OUT)
